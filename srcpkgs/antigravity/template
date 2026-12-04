@@ -1,8 +1,8 @@
 # Template file for 'antigravity'
 pkgname=antigravity
-version=2.37.0
+version=2.38.0
 revision=1
-_buildver=6712985268387840
+_buildver=6251994718011392
 archs="x86_64"
 create_wrksrc=yes
 depends="gtk+3 nss alsa-lib dbus glib libX11 libXcomposite libXdamage libXext libXfixes libXrandr libxkbcommon mesa xdg-utils"
@@ -11,7 +11,7 @@ maintainer="CasperGamingOne <caspergamingone@proton.me>"
 license="custom:Google-Antigravity"
 homepage="https://antigravity.google"
 distfiles="https://storage.googleapis.com/antigravity-public/antigravity-hub/${version}-${_buildver}/linux-x64/Antigravity.tar.gz"
-checksum=a415d936e682172e9309bac93617ff5c885803cc8aef187bb82ce27b1e049ab9
+checksum=09d3d563c25432fc64ab512514858abeb43c0b0535070e0ff16e72da07abc5c9
 restricted=yes
 nostrip=yes
 
