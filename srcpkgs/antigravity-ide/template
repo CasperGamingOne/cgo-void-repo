@@ -1,8 +1,8 @@
 # Template file for 'antigravity-ide'
 pkgname=antigravity-ide
-version=2.9.0
+version=2.10.0
 revision=1
-_buildver=4671306730438656
+_buildver=5643617398816768
 archs="x86_64"
 create_wrksrc=yes
 depends="gtk+3 nss alsa-lib dbus glib libX11 libXcomposite libXdamage libXext libXfixes libXrandr libxkbcommon mesa xdg-utils"
@@ -11,7 +11,7 @@ maintainer="CasperGamingOne <caspergamingone@proton.me>"
 license="custom:Google-Antigravity"
 homepage="https://antigravity.google"
 distfiles="https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/${version}-${_buildver}/linux-x64/Antigravity%20IDE.tar.gz>antigravity-ide-${version}.tar.gz"
-checksum=f0193df2558e35ff98fafe829a5c318a1ae0957942343597eb9f97098e276b23
+checksum=f95d60362a342e7a19186825b4dde57d5031eb9d1c820519a967ed2fc824d09d
 restricted=yes
 nostrip=yes
 
