@@ -1,8 +1,8 @@
 # Template file for 'megasync'
 pkgname=megasync
-version=7.0.0
+version=7.0.1
 revision=1
-_debrev=2.1
+_debrev=1.1
 archs="x86_64"
 create_wrksrc=yes
 depends="qt5-declarative qt5-quickcontrols qt5-quickcontrols2 qt5-graphicaleffects qt5-svg qt5-x11extras libX11 libxcb openssl glib dbus-libs hicolor-icon-theme xdg-utils"
@@ -11,7 +11,7 @@ maintainer="CasperGamingOne <caspergamingone@proton.me>"
 license="custom:MEGA LIMITED CODE LICENCE"
 homepage="https://mega.io/desktop"
 distfiles="https://mega.nz/linux/repo/Debian_12/amd64/megasync_${version}-${_debrev}_amd64.deb"
-checksum=85f7e560587011c0abe4f0623ff39a10e945a6422aa04060e64e8aef6c236002
+checksum=2bf0ec7ea63447c066d1a35c538c65b2fba9ebaca4f997322bf35466e2af0b81
 restricted=yes
 nostrip=yes
 noshlibprovides=yes
