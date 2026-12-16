@@ -20,6 +20,10 @@ distfiles="https://gitlab.com/ananicy-cpp/ananicy-cpp/-/archive/v${version}/anan
 checksum="d75157b9588748ce6ae04c3e2d71625d8eec6bf2d23e06f8cb6f9687c74813f7
  91da2ae358f1f83e4a3e3b9b42abacf235be75f347a9b1ede1b3dd67a2dae5a6"
 
+post_patch() {
+	vsed -i '1i#include <cstring>' src/utility/argument_parsing/argument.cpp
+}
+
 post_install() {
 	vdoc README.md
 
