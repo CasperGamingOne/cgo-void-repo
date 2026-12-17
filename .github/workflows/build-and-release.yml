@@ -54,6 +54,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Run regression tests
+        run: python3 -m unittest discover -s tests -v
+
       - name: Calculate Parallel Matrix
         id: matrix_planner
         env:
