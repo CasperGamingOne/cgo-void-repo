@@ -23,6 +23,7 @@ checksum="d75157b9588748ce6ae04c3e2d71625d8eec6bf2d23e06f8cb6f9687c74813f7
 post_patch() {
 	vsed -i '1i#include <cstring>' src/utility/argument_parsing/argument.cpp
 	vsed -i '1i#include <cstdint>' src/platform/linux/backtrace.cpp
+	vsed -i '1i#include <cstring>' src/platform/linux/singleton_process.cpp
 }
 
 post_install() {
